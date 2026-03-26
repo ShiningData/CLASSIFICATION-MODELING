@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Model artifacts (large binary files)
+models/*.joblib
+
+# Processed data (generated output)
+data/processed/
+
+# OS
+.DS_Store
+Thumbs.db
